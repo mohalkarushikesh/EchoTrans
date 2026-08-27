@@ -1,4 +1,4 @@
-# Bhashantar : Neural Machine Translation Engine 🌉
+# Bhashantar : Neural Machine Translation Engine 
 
 An advanced **Sequence-to-Sequence (Seq2Seq)** translation system built with **TensorFlow** and **Keras**, capable of translating between **English** and **Marathi** using **Bidirectional LSTMs**.
 
